@@ -69,7 +69,7 @@ function resolveDefaultWsUrl(): string {
     return `${wsProtocol}//${parsed.host}/yjs`;
   }
   if (isHttpsRuntime) {
-    return 'wss://devstudio-1.onrender.com/yjs';
+    return 'wss://devspace-updated-1.onrender.com/yjs';
   }
   return `ws://${runtimeHost}:8080/yjs`;
 }

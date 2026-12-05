@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://devstudio-1.onrender.com/api/:path*"
+      "destination": "https://devspace-updated-1.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",
